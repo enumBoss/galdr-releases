@@ -65,10 +65,10 @@ the listening history you already have, so the parts of Galdr that are about *yo
 than filling as you play.
 
 - **Last.fm**: sign in with your Last.fm account; there is no key to make or type. Scrobbling works
-  as it always has. Since 1 December 2026 Last.fm lets an app *read* from it (your listening history
-  and loves, biographies, similar artists) only if the app's developer pays for Last.fm Pro, so for
-  now Galdr scrobbles to Last.fm and fills the rest in from ListenBrainz, MusicBrainz and Wikipedia.
-  If Last.fm lets Galdr read again, your loves and Last.fm history sync again by themselves.
+  as it always has. Last.fm lets an app *read* from it (your listening history and loves,
+  biographies, similar artists) only while the app's developer has Last.fm Pro; you never need Pro
+  yourself. If that ever lapses, scrobbling carries on, ListenBrainz, MusicBrainz and Wikipedia fill
+  in new music, and Galdr catches up by itself when Last.fm allows it again.
 - **ListenBrainz**: paste your token. It takes your listens and loves and brings your listening
   history in. Its open listening data is also where similar artists and popularity come from, for
   every install, connected or not.
